@@ -1,3 +1,6 @@
+<!-- Banner or Header -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6E48AA,100:9D50BB&height=200&section=header&text=Hi%20I'm%20Parama%20Roy!%20👋&fontSize=40&fontColor=fff&animation=fadeIn)
+
 # 💫 About Me:
 🎓 **2nd Year IT Student** at **Narula Institute of Technology**  
 💻 Passionate about **Frontend Development** and **Programming**  
@@ -25,27 +28,22 @@
 ## 🌱 Currently Learning:
 - Advanced CSS & Responsive Web Design  
 - JavaScript Basics  
-- Git & GitHub
+- Git & GitHub  
 - Problem Solving with DSA  
 
 ---
 
 ## 🎯 Goals:
-- 💻 Build a **personal portfolio website**  
-- 🚀 Contribute to **open-source projects**  
+- 💻 Build a **personal portfolio website**   
 - 🌟 Become a **Frontend Developer Intern**
 
 ---
 
 ## 📫 Connect With Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](your_link_here)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your_email_here)
-
----
-
-## 📊 GitHub Stats:
-![Parama's GitHub stats](https://github-readme-stats.vercel.app/api?username=your_github_username&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your_github_username&layout=compact&theme=radical)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](
+www.linkedin.com/in/
+parama-roy-08191a31b)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sonuparama2005@gmail.com)
 
 ---
 
