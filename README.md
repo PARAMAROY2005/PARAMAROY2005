@@ -190,12 +190,10 @@ Responsive websites using HTML, CSS and JavaScript.
 
 ---
 
-# 👀 Visitor Count
+# 👀 Visitor Counter
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=8A2BE2&style=for-the-badge"/>
-
+  <img src="https://komarev.com/ghpvc/?username=aniruddhadhar7&label=Profile%20Views&color=1976D2&style=for-the-badge"/>
 </p>
 
 ---
